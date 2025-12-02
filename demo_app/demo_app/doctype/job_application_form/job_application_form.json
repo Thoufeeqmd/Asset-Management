@@ -1,0 +1,353 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-11-22 13:34:07.636928",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "personal_information_section",
+  "firstname",
+  "middlename",
+  "lastname",
+  "resume",
+  "photo",
+  "column_break_vpuo",
+  "date_of_birth",
+  "ddmmyyyy",
+  "gender",
+  "education",
+  "school_section",
+  "school_name",
+  "qualification_0",
+  "under_graduate_section",
+  "collegename_0",
+  "qualification_1",
+  "post_graduation_section",
+  "collegename_1",
+  "qualification",
+  "address_tab_break",
+  "address",
+  "address_line__1",
+  "address_line_2",
+  "city",
+  "stateregion",
+  "postalzip_code",
+  "country",
+  "email",
+  "phone",
+  "tab_break_3lvz",
+  "company_name",
+  "date_of_joining",
+  "date_of_leaving",
+  "designation",
+  "references_tab",
+  "reference1",
+  "name1",
+  "first_1",
+  "last_1",
+  "column_break_xwu3",
+  "email_1",
+  "phone_1",
+  "column_break_v3nw",
+  "reference2",
+  "name_2",
+  "first_2",
+  "last_2",
+  "column_break_arqi",
+  "email_2",
+  "phone_2"
+ ],
+ "fields": [
+  {
+   "fieldname": "personal_information_section",
+   "fieldtype": "Tab Break",
+   "label": "Personal Information"
+  },
+  {
+   "fieldname": "firstname",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Firstname",
+   "reqd": 1
+  },
+  {
+   "fieldname": "middlename",
+   "fieldtype": "Data",
+   "label": "Middlename"
+  },
+  {
+   "fieldname": "lastname",
+   "fieldtype": "Data",
+   "label": "Lastname"
+  },
+  {
+   "fieldname": "date_of_birth",
+   "fieldtype": "Heading",
+   "label": "Date of Birth"
+  },
+  {
+   "fieldname": "ddmmyyyy",
+   "fieldtype": "Date",
+   "label": "dd/mm/yyyy"
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Gender",
+   "options": "\nMale\nFemale\nOthers",
+   "reqd": 1
+  },
+  {
+   "fieldname": "education",
+   "fieldtype": "Select",
+   "label": "Education",
+   "options": "\nSchool\nUnder Graduate\nPost Graduate"
+  },
+  {
+   "fieldname": "resume",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Resume",
+   "reqd": 1
+  },
+  {
+   "fieldname": "address_line__1",
+   "fieldtype": "Data",
+   "label": "Address Line  1"
+  },
+  {
+   "fieldname": "address_line_2",
+   "fieldtype": "Data",
+   "label": "Address Line 2"
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Data",
+   "label": "City"
+  },
+  {
+   "fieldname": "stateregion",
+   "fieldtype": "Data",
+   "label": "State/Region"
+  },
+  {
+   "fieldname": "postalzip_code",
+   "fieldtype": "Int",
+   "label": "Postal/Zip Code"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email",
+   "reqd": 1
+  },
+  {
+   "fieldname": "company_name",
+   "fieldtype": "Data",
+   "label": "Company Name"
+  },
+  {
+   "fieldname": "date_of_joining",
+   "fieldtype": "Date",
+   "label": "Date of Joining"
+  },
+  {
+   "fieldname": "date_of_leaving",
+   "fieldtype": "Date",
+   "label": "Date of Leaving"
+  },
+  {
+   "fieldname": "designation",
+   "fieldtype": "Data",
+   "label": "Designation"
+  },
+  {
+   "fieldname": "reference1",
+   "fieldtype": "Heading",
+   "label": "Reference1"
+  },
+  {
+   "fieldname": "name1",
+   "fieldtype": "Data",
+   "label": "Name"
+  },
+  {
+   "fieldname": "email_1",
+   "fieldtype": "Data",
+   "label": "Email"
+  },
+  {
+   "fieldname": "phone_1",
+   "fieldtype": "Int",
+   "label": "Phone"
+  },
+  {
+   "fieldname": "reference2",
+   "fieldtype": "Heading",
+   "label": "Reference2"
+  },
+  {
+   "fieldname": "email_2",
+   "fieldtype": "Data",
+   "label": "Email"
+  },
+  {
+   "fieldname": "phone_2",
+   "fieldtype": "Int",
+   "label": "Phone"
+  },
+  {
+   "fieldname": "column_break_vpuo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "references_tab",
+   "fieldtype": "Tab Break",
+   "label": "References"
+  },
+  {
+   "fieldname": "column_break_xwu3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_v3nw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_arqi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "address_tab_break",
+   "fieldtype": "Tab Break",
+   "label": "Address"
+  },
+  {
+   "fieldname": "country",
+   "fieldtype": "Link",
+   "label": "Country",
+   "options": "Country"
+  },
+  {
+   "fieldname": "first_1",
+   "fieldtype": "Data",
+   "label": "First"
+  },
+  {
+   "fieldname": "last_1",
+   "fieldtype": "Data",
+   "label": "Last"
+  },
+  {
+   "fieldname": "name_2",
+   "fieldtype": "Data",
+   "label": "Name"
+  },
+  {
+   "fieldname": "first_2",
+   "fieldtype": "Data",
+   "label": "First"
+  },
+  {
+   "fieldname": "last_2",
+   "fieldtype": "Data",
+   "label": "Last"
+  },
+  {
+   "fieldname": "phone",
+   "fieldtype": "Int",
+   "label": "Phone"
+  },
+  {
+   "fieldname": "tab_break_3lvz",
+   "fieldtype": "Tab Break",
+   "label": "Previous/Current Employement Details"
+  },
+  {
+   "depends_on": "eval:doc.education == \"School\"",
+   "fieldname": "school_section",
+   "fieldtype": "Section Break",
+   "label": "School"
+  },
+  {
+   "fieldname": "qualification_0",
+   "fieldtype": "Select",
+   "label": "Qualification",
+   "options": "\n10th\n12th"
+  },
+  {
+   "depends_on": "eval:doc.education == \"Under Graduate\"",
+   "fieldname": "under_graduate_section",
+   "fieldtype": "Section Break",
+   "label": "Under Graduate"
+  },
+  {
+   "fieldname": "collegename_0",
+   "fieldtype": "Data",
+   "label": "College Name"
+  },
+  {
+   "fieldname": "qualification_1",
+   "fieldtype": "Data",
+   "label": "Qualification"
+  },
+  {
+   "depends_on": "eval:doc.education == \"Post Graduate\"",
+   "fieldname": "post_graduation_section",
+   "fieldtype": "Section Break",
+   "label": "Post Graduation"
+  },
+  {
+   "fieldname": "collegename_1",
+   "fieldtype": "Data",
+   "label": "College Name"
+  },
+  {
+   "fieldname": "qualification",
+   "fieldtype": "Data",
+   "label": "Qualification"
+  },
+  {
+   "fieldname": "school_name",
+   "fieldtype": "Data",
+   "label": "School Name"
+  },
+  {
+   "fieldname": "photo",
+   "fieldtype": "Attach Image",
+   "label": "Photo"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-24 11:49:21.414950",
+ "modified_by": "Administrator",
+ "module": "Demo App",
+ "name": "Job Application Form",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

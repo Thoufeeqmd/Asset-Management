@@ -1,0 +1,23 @@
+{
+ "content": null,
+ "creation": "2025-12-01 15:37:25.281500",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-12-01 17:11:59.257916",
+ "modified_by": "Administrator",
+ "module": "Demo App",
+ "name": "assets-manager",
+ "owner": "Administrator",
+ "page_name": "assets-manager",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Assets Manager"
+}

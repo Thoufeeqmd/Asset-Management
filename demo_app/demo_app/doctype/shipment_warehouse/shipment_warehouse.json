@@ -1,0 +1,70 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:",
+ "creation": "2025-11-25 15:46:31.723630",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "from_warehouse",
+  "column_break_vfdy",
+  "to_warehouse",
+  "section_break_yqid",
+  "items"
+ ],
+ "fields": [
+  {
+   "fieldname": "from_warehouse",
+   "fieldtype": "Link",
+   "label": "From Warehouse",
+   "options": "New Warehouse"
+  },
+  {
+   "fieldname": "column_break_vfdy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "to_warehouse",
+   "fieldtype": "Link",
+   "label": "To Warehouse",
+   "options": "New Warehouse"
+  },
+  {
+   "fieldname": "section_break_yqid",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "label": "Product List",
+   "options": "Product List"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2025-11-25 16:31:41.095018",
+ "modified_by": "Administrator",
+ "module": "Demo App",
+ "name": "Shipment Warehouse",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
